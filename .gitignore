@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model checkpoints / weights
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.safetensors
+*.bin
+
+# Training outputs
+runs/
+logs/
+checkpoints/
+wandb/
+
+# Data
+VLA_C2/
+dataset/
+action_data/
+episodes/
+datasets/
+
+# Pretrained models / backbones
+minivla-libero90-prismatic/
+pretrained_backbones/
+qwen-model/
+saved_models/
+
+# VQ checkpoints
+vq/
+vqvae_ckpts/
+vla-scripts/vqvae_ckpts_*/
+
+# Old epoch snapshots
+epoch_*/
+
+# Misc
+sample_images/
+vqvae_*_to_qwen*.json
+vqvae_code_mapping.json
+vqvae_to_qwen_mapping.json
+eval_results*.json
+quick_fix_suggestions.md
+.hf_token
+*.swp
+.claude/
